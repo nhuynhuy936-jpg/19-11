@@ -1,0 +1,68 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/*#test_id {
+    color: blue;
+    background: white;
+    text-align: left;
+    font-size: 100%;
+}
+.test_class {
+    color: red;
+    text-align:center;
+    font-size: 15px;
+    background: yellowgreen;
+}
+p {
+    color: green;
+    text-align: right;
+    font-size: 20px;
+    background: greenyellow;
+}
+/* tìm những thẻ li trong class: main-menu */
+/* .main-menu > li {
+    background: blue;
+    padding: 15px;
+    color: white; */
+/* }
+/* gọi trực tiếp con của nhóm  */
+/* .sub-menu > li {
+    color: red; 
+}*/
+/* hai thẻ cùng dùng chung relative -> có cùng vị trí */
+.container {
+    position: relative;
+}
+.button {
+    position: relative;
+    bottom: 10px;
+    right: 10px;
+}
+.container2 {
+    position: relative;
+}
+.menu {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 100%;
+}
+.container3 {
+    position: relative;
+}
+.notification {
+    position:fixed;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    padding: 10px;
+}
+body {
+    background-image: url(https://www.bing.com/images/search?view=detailV2&ccid=dQt%2BIyRm&id=E4F311789C6DCD9B90FDFFE2A1B891F9E15756E1&thid=OIP.dQt-IyRmZAUoS1xcHv2-PgHaEK&mediaurl=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fcapybara-nature-habitat-northern-pantanal-biggest-rondent-wild-america-south-american-wil_926199-2239556.jpg&cdnurl=https%3A%2F%2Fth.bing.com%2Fth%2Fid%2FR.750b7e2324666405284b5c5c1efdbe3e%3Frik%3D4VZX4fmRuKHi%252fw%26pid%3DImgRaw%26r%3D0&exph=352&expw=626&q=capybara&FORM=IRPRST&ck=38C20179D155DF013DEC021804B60C38&selectedIndex=1&itb=0&cw=1375&ch=659&ajaxhist=0&ajaxserp=0);
+   
+   
+}

@@ -1,0 +1,26 @@
+.menubar {
+    font-size: 30px;
+    display:flex;
+    flex-direction: row;
+   
+
+}
+.Introduce {
+   background: red;
+    width: 35%;
+    margin-right: 10px;
+}
+.plan {
+   background:orange;
+    width: 50%;
+    margin-right: 10px;
+}
+.contact {
+    background: yellow;
+    width: 35%;
+}
+.content-introduce {
+    color:aqua;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 12;
+}

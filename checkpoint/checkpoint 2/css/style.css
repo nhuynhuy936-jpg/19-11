@@ -1,0 +1,21 @@
+#container1 {
+    padding: 20px;
+    font-family: serif;
+    font-size: 15px;
+}
+.ig1 {
+    width: 50%;
+    height: 30%;
+}
+.mess {
+    display:flex;
+    flex-direction: column;
+}
+#recommend {
+    display:flex;
+    flex-direction: row;
+}
+.ig2 {
+    width: 60%;
+    height: 100px;
+}

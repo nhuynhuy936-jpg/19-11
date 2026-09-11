@@ -1,0 +1,67 @@
+img {
+    width: 150PX;
+    max-width:250px;
+    margin-left: 0%;
+}
+.menu-bar {
+    text-align: center;
+}
+.btn {
+    text-align: right;
+}
+.btn-click:hover {
+    border-color: black;
+    border: 2cm;
+    background: skyblue;
+    cursor: pointer;
+}
+.button:hover {
+background: skyblue;
+border: 5cm;
+cursor: pointer;
+}
+.explore {
+    background: whitesmoke;
+    color: black;
+    margin-right: 50px;
+    cursor: pointer;
+}
+.exam {
+background: whitesmoke;
+    color: black;
+    margin-right: 50px;
+    cursor: pointer;
+}
+.home {
+    background: whitesmoke;
+    color: black;
+    margin-right: 50px;
+    cursor: pointer;
+}
+.center {
+      background: whitesmoke;
+    color: black;
+    margin-right: 50px;
+    cursor: pointer;
+}
+.edu {
+     background: whitesmoke;
+    color: black;
+    margin-right: 50px;
+    cursor: pointer;
+}
+.Introduce {
+    background: whitesmoke;
+    color: black;
+    margin-right: 50px;
+    cursor: pointer;
+}
+.navbar {
+    display: flex;
+    flex-direction: row;
+}
+.anh1 {
+    width: 90%;
+    max-width: 100%;
+    border-radius: 10px;
+}

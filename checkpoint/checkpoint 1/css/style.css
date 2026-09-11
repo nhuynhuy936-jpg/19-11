@@ -1,0 +1,21 @@
+* {
+    background-color: blanchedalmond;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1 {
+    color: brown;
+    text-align: left;
+}
+img {
+    width: 40%;
+    height: 20%;
+}
+p {
+    text-align: left;
+}
+ol {
+    color: brown;
+}
+ol ul {
+    color: black;
+}

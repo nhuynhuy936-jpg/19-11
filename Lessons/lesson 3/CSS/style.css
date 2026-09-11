@@ -1,0 +1,45 @@
+/* p {
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    background: purple;
+    font-size: 16px;
+}
+font-size nên dùng px  
+background(-color) thì vẫn là thêm màu cả nền dòng văn bản
+color dùng để thêm màu cho văn bản 
+h1 {
+    text-align: center;
+} */
+.container {
+    background-color: aquamarine;
+    display:flex;
+    flex-direction: row;
+    /* chỉnh cho định dạng thành hàng ngang nhau thay vì dọc */
+    margin-bottom: 15px;
+    /* căn chỉnh lề dưới 15px */
+}
+.left-column {
+    width:50%;
+    background-color: greenyellow;
+
+}
+.right-column {
+    width: 50%;
+    background-color: greenyellow;
+}
+/* thẻ border chỉ dùng cho thẻ p, div, img và table  */
+.btn-click {
+    border: 10px; 
+/* độ dày viền nút */
+    padding: 10px;
+/* khoảng cách từ viền tới nội dung bên trong */
+background-color: black;
+color: white;
+}
+ 
+/* hiện chức năng */ /*hover là dùng khi chỉ di chuyển con chuột vào vùng chỉ định, press là nhấn 1 lần còn click là nhấn nhiều*/
+.btn-click:hover {
+    color: yellow;
+    cursor: pointer
+/* thay đổi con chuột thành hình bàn tay */
+}

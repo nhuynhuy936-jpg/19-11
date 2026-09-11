@@ -1,0 +1,32 @@
+.sedgwick-ave-regular {
+  font-family: "Sedgwick Ave", cursive;
+  font-weight: 400;
+  font-size: 60px;
+  font-style: normal;
+  text-align: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 20%;
+}
+.title {
+    background-color: #ff4c68;
+}
+.ubuntu-bold {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  
+}
+#navbarNav {
+    margin-top: 30px;
+    margin-right: 200px;
+    display:flex;
+    gap: 20px;
+}
+.title {
+  color: white;
+}
+.container-fluid {
+  font-size: 20px;
+}

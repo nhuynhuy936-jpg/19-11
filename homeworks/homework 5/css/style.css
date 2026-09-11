@@ -1,0 +1,80 @@
+* {
+    margin:0%;
+    padding: 0%;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.menu {
+    
+    font-size: 18px;
+    color: whitesmoke;
+    background: red;
+    width: 100%;
+    position: fixed;
+    margin-top: 0px;
+}
+.menu {
+    display: inline-block;
+}
+.menu img {
+    width: 70px; 
+    height: 70px;
+    margin: 10px;
+}
+#support {
+    justify-content: flex-end;
+    
+}
+.menu div {
+    display: flex;
+    gap: 10px;
+    margin: 20px;
+    display: inline-block;
+}
+
+
+input {
+    width: 500px;
+    height: 30px;
+    bottom: 20px;
+}
+.product {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    position: relative;
+    top: 240px;
+    margin-left: 55px;
+    width: 80%; 
+    height: 400px;
+    flex-wrap:nowrap;
+}
+
+
+.btn button  {
+    display: inline-block;
+    width: 100px;
+    height: 30px;
+}
+.btn :hover {
+    color: white;
+    background: red;
+    cursor: pointer;
+}
+.btn1 {
+    position: fixed;
+    top: 600px;
+    left: 13%;
+    padding: 5px;
+}
+.btn2 {
+    position: fixed;
+    top: 600px;
+    left: 46%;
+    padding: 5px;
+}
+.btn3 {
+    position: fixed;
+    top: 600px;
+    left: 79%;
+    padding: 5px;
+}

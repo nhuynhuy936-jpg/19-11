@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- HTTP GET -->
+    <form action="https://example.com/submit_form" method="get">
+        <label for="search">Tìm kiếm</label>
+        <input type="text" id="search" placeholder="Nhập tìm kiếm" name="search-item">
+        <input type="submit" value="tìm kiếm">
+    </form>
+    <!-- HTTP POST -->
+     <form action="https://example.com/submit_form" method="post" enctype="application/x-www-form-urlencoded"> 
+        <!-- cái cuối là mặc định chọn hay ko thì sẽ mã hóa cách này còn chọn cái khác thì sẽ khác  -->
+        <label for="credit-card">Nhập thẻ tín dụng</label>
+        <input type="password" id="credit-card" placeholder="Nhập số thẻ tín dụng" name="card-no">
+        <input type="submit" value="Gửi">
+    </form>
+    <!-- HTTP POST WITH FILES -->
+     <form action="https://example.com/submit_form/upload-file" method="post" enctype="multipart/form-data"> 
+        <input type="file" id="myfile" name="selectedFile">
+        <input type="submit" value="Tải lên">
+    </form>
+</body>
+</html>

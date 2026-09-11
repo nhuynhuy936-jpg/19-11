@@ -1,0 +1,11 @@
+.custome-heading {
+    font-family: sedgwick ave, cursive;
+    font-weight: 400;
+    font-size: 3.5 rem;
+    text-align: left;
+    color: white;
+}
+.custome-title-img {
+    width: 60%;
+    transform: rotate(30deg);
+}
