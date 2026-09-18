@@ -1,3 +1,41 @@
-.box-choice {
+.center {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.brand-name {
+    font-weight: bold ;
+    font-family: sans-serif; 
+    color: blue;
+}
+.choice-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+.header {
+    background-color: #DCCCAC;
+}
+.footer {
+    background-color: #DCCCAC;
+}
+.name {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    font-weight: bolder;
+    color: green;
+}
+.footer {
+    display: flex;
+    flex-direction: row;
+}
+.service-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;;
+}
+.service {
     
 }
