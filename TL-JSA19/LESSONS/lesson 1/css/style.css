@@ -1,0 +1,50 @@
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    /* Nếu số thành phần bị lẻ khi chia cột thì vẫn ok chỉ có cái cuối sẽ bị lỏm lại thoi */
+     /* Thằng cha bao nhiêu thid con sẽ dãn ra cho bằng bấy nhiêu */
+     background-color: aquamarine;
+     padding:10px;
+     grid-column-gap: 10px;
+    grid-row-gap: 20px;
+    /* viết tắt: grid-gap: 20px 10px;*/
+}
+.item {
+    background-color: antiquewhite;
+    border: 2px solid black;
+    text-align: center; 
+    padding: 20px;
+    
+}
+.container2 {
+    display: grid;
+    grid-template-rows: auto;
+    padding: 10px;
+    background-color: lightgreen;
+    grid-row-gap: 20px;
+    /* khoảng các giữa các dòng */
+}
+.item2 {
+    text-align: center;
+    background-color:chartreuse;
+    border: 1px dashed;
+    padding: 10px;
+
+}
+
+.container3 {
+    display: grid;
+    grid-template-columns: auto auto auto ;
+    grid-gap: 20px 10px;
+    background-color: lightpink;
+    
+}
+.item1, .item10 {
+    grid-column-start: 2;
+    grid-column-end: 4;           /* n   and    n-1*/
+}
+
+.item3 {
+    grid-row-start: 1;
+    grid-row-end: 3;
+}

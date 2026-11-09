@@ -1,0 +1,115 @@
+/* Container bọc toàn bộ khu vực giỏ hàng nằm dưới */
+.cart-container {
+    width: 100%;
+    max-width: 1080px; 
+    margin: 40px auto; /* Tự động căn giữa màn hình và cách Header phía trên */
+    padding: 0 20px;
+}
+
+/* Tiêu đề */
+.cart-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333333;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-align: left; /* Đảm bảo chữ tiêu đề canh trái */
+}
+
+.cart-title span {
+    font-size: 15px;
+    font-weight: normal;
+    text-transform: none;
+}
+
+/* Khung màu trắng bo góc tròn chứa nội dung */
+.cart-content {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Căn giữa toàn bộ icon, chữ, nút theo chiều ngang */
+    justify-content: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    width: 100%; /* Chiếm trọn độ rộng khung */
+}
+
+/* --- Phần dựng hình túi xách --- */
+.empty-cart-img {
+    margin-bottom: 25px;
+    display: block;
+}
+
+.cloud-bg {
+    width: 130px;
+    height: 130px;
+    background-color: #f4f4f4;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.shopping-bag {
+    width: 60px;
+    height: 55px;
+    background-color: #666666;
+    border-radius: 4px 4px 0 0;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.shopping-bag::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 18px;
+    width: 24px;
+    height: 16px;
+    border: 3px solid #666666;
+    border-radius: 12px 12px 0 0;
+    border-bottom: none;
+}
+
+.zzz {
+    position: absolute;
+    color: #999999;
+    font-weight: bold;
+    font-style: italic;
+}
+.z1 { font-size: 24px; top: 25px; left: 45px; }
+.z2 { font-size: 16px; top: 45px; left: 35px; }
+.z3 { font-size: 12px; top: 60px; left: 52px; }
+
+.plus {
+    position: absolute;
+    color: #cccccc;
+    font-size: 14px;
+}
+.p1 { top: 35px; right: 25px; }
+.p2 { top: 55px; left: 20px; }
+
+/* Dòng chữ thông báo rộng rãi, không bị gãy dòng */
+.empty-message {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 25px;
+    text-align: center;
+    white-space: nowrap; /* Giữ chữ trên một hàng không cho tự ngắt dòng bừa bãi */
+}
+
+/* Nút MUA SẮM NGAY */
+.btn-shop {
+    background-color: #c92127;
+    color: #ffffff;
+    border: none;
+    padding: 12px 40px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    white-space: nowrap; /* Giữ chữ trên nút thẳng hàng */
+}

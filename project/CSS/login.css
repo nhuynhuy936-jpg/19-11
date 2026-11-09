@@ -1,0 +1,33 @@
+
+.small-form {
+  max-width: 800px;     /* Đặt chiều rộng tối đa nhỏ */
+  padding: 15px;        /* Giảm khoảng đệm chung */
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;      /* Thu nhỏ cỡ chữ toàn form */ 
+  position: relative;
+  top: 100px;
+  left: 400px;
+  background-color:#DCCCAC ;
+}
+.changa-one-regular {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+  color: darkgreen;
+  position: relative;
+  top: 40px;
+  left: 20px;
+}
+.ubuntu-regular {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+}
+.ubuntu-medium-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}

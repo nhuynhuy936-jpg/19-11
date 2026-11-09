@@ -6,19 +6,19 @@
 .brand-name {
     font-weight: bold ;
     font-family: sans-serif; 
-    color: blue;
 }
 .choice-section {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: 20px;
+    gap: 30px;
 }
 .header {
     background-color: #DCCCAC;
 }
 .footer {
-    background-color: #DCCCAC;
+    background-color:#DCCCAC ;
+    color: black;
 }
 .name {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -36,6 +36,46 @@
     gap: 10px;
     margin-top: 20px;;
 }
-.service {
+.products {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    list-style: none;
+}
+.cards {
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-template-columns: max-content max-content max-content max-content;
+    gap: 30px 50px;
+}
+.cards img {
+    max-width: 400px;
+    max-height: 300px;
+}
+.carousel-container img {
+    width: 100%;          /* Chiều rộng full theo khung chứa đã thu nhỏ */
+    height: 600px;        /* Cố định chiều cao (thay đổi số này tùy ý bạn) */
+    object-fit: auto-fit;    /* 🌟 Quan trọng: Ảnh tự cắt góc, giữ nguyên tỷ lệ, không bị méo */
+    object-position: center; /* Giữ tâm ảnh ở chính giữa khung */
+}
+.carousel-slide {
+    /* Độ bo góc tùy chọn (ví dụ: 8px, 16px, 20px) */
+    overflow: hidden; 
+    align-items: center;
+    border-radius: 16px;
+}
+.container {
+    margin-top: 0%;
     
+}
+.search-bar {
+    width: 700px;
+    height: 40px;
+}
+body {
+    background-color: #F3F6F8;
+    color: #1F2937;
+}
+.noti {
+    margin: 10px;
 }

@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Men's Day 19/11 ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg,#141e30,#243b55);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    transition: .5s;
+}
+
+body.light {
+    background: linear-gradient(135deg,#fce4ec,#e3f2fd);
+    color: #263238;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    text-align: center;
+    position: relative;
+}
+
+.card {
+    max-width: 650px;
+    width: 100%;
+    padding: 45px 25px;
+    border-radius: 30px;
+    background: rgba(255,255,255,.10);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,.2);
+    box-shadow: 0 15px 50px rgba(0,0,0,.25);
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.date {
+    color: #ffd166;
+    font-weight: 700;
+    letter-spacing: 4px;
+    font-size: 16px;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(35px,7vw,60px);
+    margin: 25px 0;
+    background: linear-gradient(90deg,#ffd166,#ff8fab,#ffd166);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.emoji {
+    font-size: 75px;
+    margin: 15px;
+    display: inline-block;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.description {
+    line-height: 1.9;
+    font-size: 17px;
+    margin: 20px auto;
+    max-width: 500px;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    margin: 8px;
+    transition: .3s;
+    font-size: 15px;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 8px 20px #0004;
+}
+
+.primary {
+    background: linear-gradient(90deg,#ff758c,#ff7eb3);
+    color: white;
+}
+
+.secondary {
+    background: #ffd166;
+    color: #333;
+}
+
+.message {
+    display: none;
+    margin: 25px auto;
+    padding: 25px;
+    background: rgba(255,255,255,.13);
+    border-radius: 20px;
+    line-height: 2;
+    animation: appear .7s;
+}
+
+.gift {
+    font-size: 65px;
+    cursor: pointer;
+    margin: 20px;
+    display: inline-block;
+    transition: .3s;
+}
+
+.gift:hover {
+    transform: rotate(-15deg) scale(1.2);
+}
+
+.footer {
+    margin-top: 25px;
+    opacity: .7;
+    font-size: 13px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: fly 5s linear forwards;
+    z-index: 10;
+}
+
+@keyframes fly {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+#theme {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: rgba(255,255,255,.2);
+    color: white;
+    font-size: 20px;
+    padding: 12px;
+    z-index: 20;
+}
+
+body.light #theme {
+    color: #333;
+}
+
+canvas {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 15;
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<button id="theme" onclick="toggleTheme()">🌙</button>
+
+<div class="container">
+<div class="card">
+
+    <div class="date">✨ 19 . 11 . 2026 ✨</div>
+
+    <div class="emoji">🎩</div>
+
+    <h1>Happy Men's Day!</h1>
+
+    <h2>Chúc mừng ngày Quốc tế Nam giới ❤️</h2>
+
+    <p class="description">
+        Hôm nay là một ngày thật đặc biệt!
+        Chúc cho những chàng trai luôn mạnh mẽ,
+        tự tin, vui vẻ và luôn gặp thật nhiều
+        may mắn trong cuộc sống.
+    </p>
+
+    <button class="primary" onclick="openLetter()">
+        💌 Mở lời chúc bí mật
+    </button>
+
+    <button class="secondary" onclick="celebrate()">
+        🎉 Bùng nổ niềm vui
+    </button>
+
+    <div class="message" id="letter">
+        <h2>💖 Gửi đến những chàng trai tuyệt vời!</h2>
+        <p>
+            Chúc bạn luôn giữ được nụ cười trên môi,
+            có đủ bản lĩnh để vượt qua thử thách,
+            đủ kiên trì để theo đuổi ước mơ
+            và đủ hạnh phúc để tận hưởng từng khoảnh khắc.
+            <br><br>
+            Mong rằng mọi điều tốt đẹp nhất sẽ đến với bạn.
+            <br><br>
+            <b>Happy International Men's Day! 🥳</b>
+        </p>
+    </div>
+
+    <div>
+        <div class="gift" onclick="openGift()">🎁</div>
+        <p>Nhấn vào hộp quà để nhận bất ngờ!</p>
+    </div>
+
+    <div class="footer">
+        Made with ❤️ dành riêng cho ngày 19/11
+    </div>
+
+</div>
+</div>
+
+<script>
+let letterOpened = false;
+
+function openLetter() {
+    const letter = document.getElementById('letter');
+
+    letter.style.display = 'block';
+    letterOpened = true;
+
+    if(letterOpened) {
+        createHearts(20);
+    }
+}
+
+function openGift() {
+    const gifts = [
+        "🌟 Chúc bạn luôn tỏa sáng!",
+        "💰 Chúc bạn tiền vào như nước!",
+        "❤️ Chúc bạn luôn được yêu thương!",
+        "🚀 Chúc mọi ước mơ đều thành hiện thực!",
+        "🍀 Chúc bạn may mắn mỗi ngày!"
+    ];
+
+    const random = gifts[Math.floor(Math.random()*gifts.length)];
+
+    alert("🎁 MÓN QUÀ BÍ MẬT 🎁\n\n" + random);
+    createHearts(15);
+}
+
+function createHearts(amount) {
+    const icons = ["❤️","💖","💕","✨","💗"];
+
+    for(let i=0; i<amount; i++) {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = icons[Math.floor(Math.random()*icons.length)];
+
+        heart.style.left = Math.random()*100 + "vw";
+        heart.style.fontSize = (15+Math.random()*25) + "px";
+        heart.style.animationDuration = (3+Math.random()*4) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(),7000);
+    }
+}
+
+function toggleTheme() {
+    document.body.classList.toggle("light");
+
+    document.getElementById("theme").innerHTML =
+        document.body.classList.contains("light") ? "☀️" : "🌙";
+}
+
+function celebrate() {
+    createHearts(60);
+    startFireworks();
+}
+
+// Pháo hoa
+const canvas = document.getElementById("fireworks");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+
+function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+
+window.addEventListener("resize",resize);
+resize();
+
+function startFireworks() {
+    for(let i=0;i<5;i++) {
+        const x = Math.random()*canvas.width;
+        const y = Math.random()*canvas.height*.6;
+
+        for(let j=0;j<50;j++) {
+            const angle = Math.PI*2*j/50;
+            const speed = Math.random()*5+2;
+
+            particles.push({
+                x,y,
+                vx:Math.cos(angle)*speed,
+                vy:Math.sin(angle)*speed,
+                life:80,
+                color:`hsl(${Math.random()*360},100%,65%)`
+            });
+        }
+    }
+}
+
+function animate() {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+
+    particles.forEach((p,index)=>{
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += .04;
+        p.life--;
+
+        ctx.globalAlpha = Math.max(0,p.life/80);
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x,p.y,3,0,Math.PI*2);
+        ctx.fill();
+
+        if(p.life<=0) particles.splice(index,1);
+    });
+
+    ctx.globalAlpha=1;
+    requestAnimationFrame(animate);
+}
+
+animate();
+
+// Trái tim bay ngẫu nhiên
+setInterval(()=>{
+    if(Math.random()>.5) createHearts(1);
+},1500);
+
+</script>
+
+</body>
+</html>
